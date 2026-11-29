@@ -1,0 +1,1 @@
+Statscope for NeoForge 1.21.1 · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/statscope) · [Source](https://github.com/Drehverschluss/Statscope) · [Report a bug](https://github.com/Drehverschluss/Statscope/issues)
