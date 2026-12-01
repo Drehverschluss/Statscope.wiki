@@ -31,7 +31,16 @@ Templates: `melee`, `ranged`, `caster_weapon`, `armor`, `caster_armor`, `shield`
 5. The item class (sword, armor, bow, shield, tiered item …).
 6. Tag `statscope:include` → a lean `tool` for anything else.
 
-An item whose own values give a spell school becomes `caster_weapon` or `caster_armor` (affixes and gems do not count).
+An item whose own values give a spell school becomes `caster_weapon` or `caster_armor` (affixes and gems do not count). The spell schools come from Spell Power's registry: every school of the magic archetype except `generic`, so add-ons such as More RPG Library count too, while their ranged and melee schools (Fire Ranged, Rage Melee …) do not. `categories.caster.school_attributes` adds schools of mods without Spell Power, `categories.caster.exclude_school_attributes` takes a school out:
+
+```json
+{
+  "format": 1,
+  "categories": {
+    "caster": { "school_attributes": ["mymod:ice_power"], "exclude_school_attributes": ["spell_power:soul"] }
+  }
+}
+```
 
 ```json
 {
@@ -44,7 +53,11 @@ An item whose own values give a spell school becomes `caster_weapon` or `caster_
 
 ## Core stats
 
-`core_stats` lists the core stat slots per template. Each slot names candidate attributes; only attributes the item really has are shown. `pick` is `first` (the first candidate the item has, default) or `max` (the largest of all).
+`core_stats` lists the core stat slots per template. Each slot names candidate attributes; only attributes the item really has are shown. `pick` is `first` (the first candidate the item has, default) or `max` (the largest one; it only compares candidates of the same kind as the first one the item has, spell schools with spell schools and other attributes with other attributes, so max mana is never compared with spell power). `{ "schools": true }` is one slot per spell school the item has, the highest value first (the built-in `caster_weapon`).
+
+Only attributes from the item itself and from the power level count as core stats and base values. An attribute that only affixes or gems give stands in the affix group and never takes a core stat slot.
+
+Built in: `armor` and `caster_armor` show armor, toughness, max health and max mana (`runelessrpg:max_mana`, `irons_spellbooks:max_mana`, `ars_nouveau:ars_nouveau.perk.max_mana`); the first value the item has is the big one.
 
 ```json
 {

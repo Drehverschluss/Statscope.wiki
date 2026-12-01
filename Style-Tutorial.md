@@ -21,7 +21,7 @@ Every field is optional. A missing field gets its default, a broken field is log
 | `name` | text (`"Default"`) | name shown after the style key ("Style: Diablo") |
 | `view` | `hybrid` / `text` (`hybrid`) | `hybrid` = drawn view with large numbers, icons and bars; `text` = plain text lines (also the fallback after an error) |
 | `attribute_descriptions` | bool (`true`) | with Ctrl, a small description under the first line of every attribute, if a resource pack or mod has a text for `<attribute key>.desc` |
-| `apotheosis_rarity_word` | text (`"never"`) | reserved; Apotheosis' rarity only shows through the color of the name |
+| `apotheosis_rarity_word` | `never` / `ctrl` / `always` (`never`) | Apotheosis' rarity as a word behind the rarity tier in the head ("Epic ★★★★ · Mythic", in the rarity's color); `ctrl` only with Ctrl; without Tooltip Overhaul at the front of the type line, without RarityCore alone in the head. No effect without Apotheosis. All built-in styles say `never`: the color of the name shows it already |
 | `sections` | list | order, visibility, alignment and headings of the sections |
 | `groups` | list of lists | which sections belong together; separators go between groups |
 | `layout` | object | measures of the drawn view |
@@ -144,6 +144,8 @@ The power level factor (Ctrl) moves together with the power level line.
 | `socket_filled` / `socket_empty` | `"●"` / `"◇"` | sockets |
 | `set_active` / `set_inactive` | `"◆"` / `"◇"` | worn / missing set pieces |
 | `bonus_active` | `"▲ "` | active set bonuses |
+| `gem` | `"◇ "` | values in the affix group that only a gem gives |
+| `gem_effect` | `"◇ "` | gem bonuses without an attribute (effects, durability, enchantment levels) |
 
 Use characters of Minecraft's own font; "§" is Minecraft's format character and disappears.
 
@@ -158,7 +160,7 @@ Use characters of Minecraft's own font; "§" is Minecraft's format character and
 | `separators.between_groups` | `ornament` / `line` / `blank` / `none` (`ornament`) | between groups (ornament = a line with the glyph in the middle) |
 | `separators.between_sections` | `blank` / `line` / `ornament` / `none` (`blank`) | between sections in the text view; the drawn view uses `layout.section_gap` |
 | `separators.glyph` | text (`"◆"`) | the glyph of the ornament |
-| `sockets.display` | `compact` / `symbols` / `list` / `apotheosis` (`apotheosis`) | gem picture and bonus per socket; one row of socket symbols then the bonuses; one paragraph "+10 Attack Damage · 1 empty"; or Apotheosis' own component |
+| `sockets.display` | `compact` / `symbols` / `list` / `apotheosis` (`apotheosis`) | gem picture and name per socket; one row of socket symbols then the gem names; one paragraph "Flawed Ballast Gem · 1 empty"; or Apotheosis' own component. The gem's values stand in the affix group, Ctrl shows its bonus with the effective value |
 | `sockets.gem_scale` | 0.25–1 (`0.5`) | size of the gem picture (1 = 16 px) |
 | `sockets.label` | bool (`false`) | "Sockets: " in front |
 | `spells.label_key` | translation key prefix (`"statscope.spell"`) | the spell line uses `<label_key>.active/.passive/.modifier`: "Spell: Flurry", `statscope.spell.skill` gives "Skill: Flurry" |
@@ -193,7 +195,7 @@ Colors as `"#RRGGBB"`.
 | `accent` | `#F0A43A` | the bar left of lines opened by Alt or Ctrl, the power level factor, the "Style: …" hint |
 | `breakdown_gem` | `#BDB4C7` | gem names in the breakdown |
 | `enchantment` | `#C4A7F5` | enchantment lines Statscope does not build itself |
-| `enchantment_value` | `#A99CB8` | the number next to an enchantment |
+| `enchantment_value` | `#A99CB8` | the number next to an enchantment (with Ctrl) |
 | `property_name` / `property_value` | `#7F7F7F` / `#F0F0F0` | "Attack Damage: " and its value in property lines |
 
 Statscope draws no background; colors have to be readable on the backgrounds of Tooltip Overhaul (or vanilla).

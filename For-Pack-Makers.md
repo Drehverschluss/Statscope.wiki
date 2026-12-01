@@ -73,6 +73,7 @@ More notes:
 - **Better Advanced Tooltips:** stays, its lines go to the advanced section (F3+H).
 - **SimplyTooltips:** set `enableTooltipRendering = false`, otherwise it replaces Tooltip Overhaul and Statscope for its items.
 - **Attribute icon packs:** Statscope puts the first icon glyph of an attribute name in front of the value. If a language of your pack shows no icons, the icon pack has no translation for that language; add one with the same glyphs.
+- **Own core stat rules for armor and staffs** made for 0.1.0 (armor with health and mana, one slot per spell school) are not needed any more from 0.1.1 on; remove them, otherwise their fixed slots stay (no sorting of the schools by value).
 - **Attribute descriptions** (Ctrl) come from the keys `<attribute key>.desc`. Apothic Attributes brings 50 of them, attribute icon packs often more. A small resource pack can add your own or translate them.
 
 ## Checking your pack

@@ -1,6 +1,7 @@
 # Known limitations
 
 - **Equipment only.** Gems, enchanted books, potions and other items keep their tooltip. Enchanted books show no numbers.
+- **Spell schools need Spell Power** to be found on their own. Schools of mods without Spell Power go into the rule files (`categories.caster.school_attributes`, see [[Rules]]).
 - **No DPS.** Statscope only shows numbers that are on the item. Combo multipliers, dual wielding or values from other gear are not computed into a single number.
 - **Rings and necklaces need the Curios API.** Their values and the ring comparison come from the Curios API: Curios itself, or Accessories with its Curios compat layer. With Accessories alone, its own lines are sorted into the tooltip, but there are no ring values from the data and no ring comparison.
 - **Tooltip Overhaul hooks.** The rarity tier in the head, pinned tooltips and switching off Tooltip Overhaul's comparison use small mixins into Tooltip Overhaul 2.1.1. If a later version changes those places, Statscope logs it at start and that part falls back (tier in the type line, raw pinned tooltips, both comparisons on Shift).
@@ -13,5 +14,4 @@
 - **Relative percent values** ("+20% Spell Power") are shown as the game writes them; whether that is percentage points or a share of the base value is not explained.
 - **Durability:** Unbreaking and Apotheosis' durability bonus are shown separately, not as one combined chance.
 - **Apotheosis' Stoneforming picture** is wide and makes tooltips of such tools wide.
-- **Apotheosis' rarity word** is not shown; its rarity only shows through the color of the name (the style field `apotheosis_rarity_word` is reserved).
 - **Packs only with Accessories** (no Curios API) get no ring comparison, see above.

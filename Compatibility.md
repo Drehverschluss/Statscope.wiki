@@ -6,13 +6,13 @@ Statscope needs only NeoForge. Everything below is optional; each integration is
 |---|---|---|---|
 | [Tooltip Overhaul](https://www.curseforge.com/minecraft/mc-mods/tooltip-overhaul) | 2.1.1 | config by reflection, four small optional mixins | background, frame and head (its own work); the rarity tier in its rating line; Statscope's sections in pinned tooltips; its own comparison switched off |
 | Apotheosis (+ Apothic Attributes, Placebo) | 8.9.0 | item data through its API | affixes with ranges and rolls, resistances, effects, legendary powers, sockets with gems, durability bonus, malice; the loot category decides the template; Apothic's attribute descriptions on Ctrl |
-| Spell Engine (+ Spell Power) | 1.10.9 | item data through its API | spells and passives, spell details on Alt, set bonuses with worn pieces; caster gear by its spell school |
+| Spell Engine (+ Spell Power) | 1.10.9 / 1.6.0 | item data and Spell Power's school registry through their API | spells and passives, spell details on Alt, set bonuses with worn pieces; the spell schools (magic schools only, also those of More RPG Library 2.8.4) for caster gear and its core stats |
 | RarityCore | 1211.14.9 | through its API | rarity tier with stars |
 | Curios API | 9.5.1 | through its API | values of rings, necklaces and other curios with their slot, the ring comparison |
 | Accessories | 1.1.0-beta.54 | translation keys | its slot and attribute lines are sorted in; with its Curios compat layer (0.1.13) the Curios API reads the Accessories slots, so ring values and the ring comparison work too |
 | Better Combat | 2.4.0 | weapon data (no compile dependency) | weapon kind, two-handed, attack range computed like Better Combat does in combat |
 | Dungeon Difficulty | 3.9.2 | item data | power level, with Ctrl the factor |
-| Afterwear | 1.2.1 | item data | integrity (Pristine, Worn …) in the footer; values of worn items as the game uses them |
+| Afterwear | 1.2.1 | item data | integrity (Pristine, Worn …) in the footer; values of worn items as the game uses them, with Ctrl the nominal value and the wear factor of gems and enchantments |
 | Icon Leading Tooltip | 1.0.8 | – | works side by side; on equipment Statscope places the icons itself |
 
 ## Lines of other mods

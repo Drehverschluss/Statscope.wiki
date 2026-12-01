@@ -18,6 +18,12 @@ Statscope builds the attribute section itself, so NeoForge's breakdown does not 
 **Why is a number blue?**
 The total includes parts from affixes, gems or enchantments ("improved" color). Ctrl shows the parts.
 
+**Where are the numbers of my gem?**
+In the affix group: on the affix line of the same value (affix and gem together), or on its own ◇ line. The socket names the gem; Ctrl shows its bonus with the effective value (worn items show a little less, with the wear factor).
+
+**Why does Sharpness show no number?**
+The line shows name and level as in the game. Hold Ctrl for the number.
+
 **Why is there no DPS?**
 It cannot be computed honestly in a modded game (combos, dual wielding, effects, values of other gear). Statscope only shows numbers that are on the item.
 

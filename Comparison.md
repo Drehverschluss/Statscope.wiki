@@ -35,7 +35,9 @@ Set the mode with `compare.mode` in the [[Configuration]] or switch it in game w
 - The difference is that of the **shown** number in its precision: "+70%" against "+32%" gives "▲ 38".
 - Whether higher is better comes from the rule file (`compare.polarity`, e.g. pull time: lower is better) or from the color the game gives a positive value of the attribute.
 - Affixes are paired by affix, then by attribute; effects and legendary powers by affix, with the first different number ("▲ 5%").
-- Enchantments compare their number ("Sharpness V +3 Attack Damage ▲ 1"); Ctrl shows what the equipped item has. Curses: less is better.
+- Enchantments compare their level ("Sharpness V ▲ 2"); with Ctrl their number ("▲ 15.1%") and what the equipped item has. Curses: less is better.
+- Gems: a gem the equipped item does not have gets ▲, a gem it has and the hovered item not stands as "▼ <gem name>" in the sockets, the same gem has no marker. Their values compare in the affix group.
+- Several spell schools on a staff are shown one by one, each with its own marker (the equipped staff may have other schools).
 - A different core stat (a frost robe against an arcane robe) shows honestly as "new" and "lost".
 
 ## Set bonus and two-handed weapons

@@ -18,15 +18,15 @@ From top to bottom:
 | Head | Name and icon (Tooltip Overhaul), right below the rarity tier with its stars (RarityCore) |
 | Type line | Slot, two-handed, power level, enchantment slots |
 | Core stats | The most important values in large print: here Attack Damage, below it Attack Speed and Attack Range |
-| Affixes | Apotheosis' stat affixes with ◆, ★ for a roll above the maximum |
+| Affixes | Apotheosis' stat affixes with ◆ (with a gem on the same value: affix and gem together), ★ for a roll above the maximum; values only a gem gives with ◇ |
 | Effects | Effects on hit, when attacked … |
 | Legendary power | Name in orange, description below |
-| Sockets | Gem with its bonus, empty sockets as ◇ |
-| Enchantments | Name, level and the real number ("+3 Attack Damage") |
+| Sockets | Gem picture and name, empty sockets as ◇; Ctrl shows the bonus |
+| Enchantments | Name and level as in the game; Ctrl shows the real number ("+3 Attack Damage") |
 | Spells | "Spell: Flurry" (details with Alt) |
 | Footer | Durability bar, integrity, durability bonus, key hint |
 
-A value with affix or gem parts (here 43.7 Attack Damage) shows the **total** in blue; the affix stands in its own line below as well. Every section only shows up when it has content, so a plain iron sword gets a short tooltip.
+A value with affix or gem parts (here 43.7 Attack Damage) shows the **total** in blue; the affix stands in its own line below as well. Values that only affixes or gems give stand in the affix group only. Every section only shows up when it has content, so a plain iron sword gets a short tooltip.
 
 ## Hold a key
 

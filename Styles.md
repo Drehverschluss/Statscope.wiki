@@ -15,7 +15,8 @@ Switch the style with the key *Tooltip: style* (not bound by default) or with `s
 - Type line and core stats centered, the first core stat 1.5 times as large with its icon, the others in a small line below.
 - Status (power level, enchantment slots) in the type line, split into a second line when it does not fit.
 - Affixes with ◆ (★ for a roll above the maximum), resistances with ⛨, effects with ◆, legendary powers with their name in orange and the description below.
-- Sockets compact: gem picture and bonus, empty sockets in one line.
+- Sockets compact: gem picture and name, empty sockets in one line; gem values with ◇ in the affix group.
+- Several spell schools with the same value fold together: "+5 Spell Power", the schools below.
 - Ornament separators (a line with ◆) between groups of sections.
 - Footer with a durability bar and a small line below it.
 
@@ -27,7 +28,7 @@ Switch the style with the key *Tooltip: style* (not bound by default) or with `s
 - Core stat twice as large.
 - ◇ in front of base values, ◆ in front of affixes, resistances and effects.
 - Legendary power as an orange paragraph "✦ …"; its name only with Ctrl.
-- Sockets as circles "● ○ +10 Attack Damage", "Skill: Flurry".
+- Sockets as circles "● ○ Flawed Ballast Gem", gem values with ◈, "Skill: Flurry".
 - Line separators; footer as text: "Durability: 2031 / 2031 · Pristine · ignores 66% durability damage · Enchantments: 1/3", the mod name on the right.
 - Comparison with ▲/▼ and an orange "new" badge.
 
@@ -38,7 +39,7 @@ Switch the style with the key *Tooltip: style* (not bound by default) or with `s
 - Everything centered, the rarity tier centered in the head as well.
 - Core stats as properties "Attack Damage: 43.7" (name grey, value white, improved values blue) right under the type line, then power level and enchantment slots as their own group.
 - All affixes blue without bullets, ornament separators.
-- "Sockets: ● ○ …", "Grants Skill: Flurry", durability as a small text line.
+- "Sockets: ● ○ …" with the gem names, "Grants Skill: Flurry", durability as a small text line; spell schools as "Spell Power: +5" with the schools below.
 - Comparison as "+0.3" / "-0.3" without arrows, "new" in blue without a frame, lost lines centered.
 
 ## Vanilla+ (`vanilla_plus`)
@@ -48,7 +49,7 @@ Switch the style with the key *Tooltip: style* (not bound by default) or with `s
 - Minecraft's colors, left aligned, with the icon column.
 - The rarity tier as RarityCore writes it ("[Legendary] ★★★★★").
 - Headings like the game writes them: "When in Main Hand:", "When worn as ring:", "Affixes:", "Enchantments 1/3:"; lines 4 pixels indented.
-- Effects and legendary powers in yellow with "•", "Sockets: +10 Attack Damage · 1 empty", "Spell: Flurry".
+- Effects and legendary powers in yellow with "•", "Sockets: Flawed Ballast Gem · 1 empty", "Spell: Flurry"; spell schools as "+5 Spell Power: Arcane · Fire".
 - Durability in normal size; comparison as "+" / "-" in green and red.
 
 ## The comparison in each style
