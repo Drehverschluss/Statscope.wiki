@@ -31,7 +31,7 @@ Templates: `melee`, `ranged`, `caster_weapon`, `armor`, `caster_armor`, `shield`
 5. The item class (sword, armor, bow, shield, tiered item …).
 6. Tag `statscope:include` → a lean `tool` for anything else.
 
-An item whose own values give a spell school becomes `caster_weapon` or `caster_armor` (affixes and gems do not count). The spell schools come from Spell Power's registry: every school of the magic archetype except `generic`, so add-ons such as More RPG Library count too, while their ranged and melee schools (Fire Ranged, Rage Melee …) do not. `categories.caster.school_attributes` adds schools of mods without Spell Power, `categories.caster.exclude_school_attributes` takes a school out:
+An item whose own values give a spell school becomes `caster_weapon` or `caster_armor` (affixes and gems do not count). The spell schools come from Spell Power's registry: every school of the magic archetype except `generic`, so add-ons such as More RPG Library count too, while their ranged and melee schools (Fire Ranged, Rage Melee …) do not. `categories.caster.school_attributes` adds schools of mods without Spell Power, `categories.caster.exclude_school_attributes` takes a school out. The same list decides which lines fold together: schools with the same value in the core stats of a staff, and since 0.1.3 also in the base values and the affix group ("◇ +9.74% Spell Power" with the schools below). Healing Power and resistances never fold.
 
 ```json
 {

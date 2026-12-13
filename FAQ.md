@@ -21,6 +21,9 @@ The total includes parts from affixes, gems or enchantments ("improved" color). 
 **Where are the numbers of my gem?**
 In the affix group: on the affix line of the same value (affix and gem together), or on its own ◇ line. The socket names the gem; Ctrl shows its bonus with the effective value (worn items show a little less, with the wear factor).
 
+**Where are the lines of my spell schools?**
+Schools with the same value stand in one line: "◇ +9.74% Spell Power" with the schools below (a gem that gives every school, a robe with several schools). Only lines of the same kind (base value, affix, gem) with the same operation and the same shown number fold together; Healing Power keeps its own line. Ctrl and the comparison with Shift show every school on its own.
+
 **Why does Sharpness show no number?**
 The line shows name and level as in the game. Hold Ctrl for the number.
 

@@ -16,7 +16,7 @@ Switch the style with the key *Tooltip: style* (not bound by default) or with `s
 - Status (power level, enchantment slots) in the type line, split into a second line when it does not fit.
 - Affixes with ◆ (★ for a roll above the maximum), resistances with ⛨, effects with ◆, legendary powers with their name in orange and the description below.
 - Sockets compact: gem picture and name, empty sockets in one line; gem values with ◇ in the affix group.
-- Several spell schools with the same value fold together: "+5 Spell Power", the schools below.
+- Several spell schools with the same value fold together: "+5 Spell Power", the schools below. In the base values and the affix group the same: "◇ +9.74% Spell Power" with the schools in a small line below, indented to the text above (since 0.1.3).
 - Ornament separators (a line with ◆) between groups of sections.
 - Footer with a durability bar and a small line below it.
 
@@ -39,7 +39,7 @@ Switch the style with the key *Tooltip: style* (not bound by default) or with `s
 - Everything centered, the rarity tier centered in the head as well.
 - Core stats as properties "Attack Damage: 43.7" (name grey, value white, improved values blue) right under the type line, then power level and enchantment slots as their own group.
 - All affixes blue without bullets, ornament separators.
-- "Sockets: ● ○ …" with the gem names, "Grants Skill: Flurry", durability as a small text line; spell schools as "Spell Power: +5" with the schools below.
+- "Sockets: ● ○ …" with the gem names, "Grants Skill: Flurry", durability as a small text line; spell schools as "Spell Power: +5" with the schools below (in the base values and the affix group "+9.74% Spell Power", the schools below).
 - Comparison as "+0.3" / "-0.3" without arrows, "new" in blue without a frame, lost lines centered.
 
 ## Vanilla+ (`vanilla_plus`)
@@ -49,7 +49,7 @@ Switch the style with the key *Tooltip: style* (not bound by default) or with `s
 - Minecraft's colors, left aligned, with the icon column.
 - The rarity tier as RarityCore writes it ("[Legendary] ★★★★★").
 - Headings like the game writes them: "When in Main Hand:", "When worn as ring:", "Affixes:", "Enchantments 1/3:"; lines 4 pixels indented.
-- Effects and legendary powers in yellow with "•", "Sockets: Flawed Ballast Gem · 1 empty", "Spell: Flurry"; spell schools as "+5 Spell Power: Arcane · Fire".
+- Effects and legendary powers in yellow with "•", "Sockets: Flawed Ballast Gem · 1 empty", "Spell: Flurry"; spell schools as "+5 Spell Power: Arcane · Fire" (in the base values and the affix group "+9.74% Spell Power" with the schools in the line below).
 - Durability in normal size; comparison as "+" / "-" in green and red.
 
 ## The comparison in each style

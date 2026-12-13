@@ -5,7 +5,7 @@ All keys are in *Options → Controls → Statscope* and can be rebound. Statsco
 | Key | Default | While hovering equipment |
 |---|---|---|
 | Tooltip: abilities | Left Alt | Abilities: spell details (channel time, range, cooldown, costs), passives, explanations of effects |
-| Tooltip: info | Left Ctrl | Info: value ranges and rolls of affixes, affix names, the breakdown of every total, power level factor, set pieces, descriptions of attributes and enchantments |
+| Tooltip: info | Left Ctrl | Info: value ranges and rolls of affixes, affix names, the breakdown of every total, power level factor, set pieces, descriptions of attributes and enchantments, every spell school on its own |
 | Tooltip: compare with equipped | Left Shift | The [[Comparison]] with your equipped item |
 | Tooltip: comparison mode | not bound | Switches the comparison mode: off → compact → inline → side by side |
 | Tooltip: style | not bound | Switches the style: hybrid → diablo → poe → vanilla_plus → your own styles |

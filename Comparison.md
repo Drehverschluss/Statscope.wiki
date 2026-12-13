@@ -37,7 +37,7 @@ Set the mode with `compare.mode` in the [[Configuration]] or switch it in game w
 - Affixes are paired by affix, then by attribute; effects and legendary powers by affix, with the first different number ("▲ 5%").
 - Enchantments compare their level ("Sharpness V ▲ 2"); with Ctrl their number ("▲ 15.1%") and what the equipped item has. Curses: less is better.
 - Gems: a gem the equipped item does not have gets ▲, a gem it has and the hovered item not stands as "▼ <gem name>" in the sockets, the same gem has no marker. Their values compare in the affix group.
-- Several spell schools on a staff are shown one by one, each with its own marker (the equipped staff may have other schools).
+- Several spell schools are shown one by one, each with its own marker (the equipped item may have other schools): on a staff, in the base values and in the affix group. Without Shift, equal schools fold into one line ("+5 Spell Power").
 - A different core stat (a frost robe against an arcane robe) shows honestly as "new" and "lost".
 
 ## Set bonus and two-handed weapons
