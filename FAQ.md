@@ -46,7 +46,7 @@ Copy a built-in style file to `config/statscope/styles/<id>.json`, change it, ru
 Statscope uses the icons of attribute icon resource packs. Without such a pack, or if the pack has no translation for your language, the values have no icon.
 
 **Does Statscope cost FPS?**
-No measurable amount. Tooltips are cached per item; a cached tooltip costs less than the same tooltip without Statscope, and a rebuild (about one millisecond) only happens when something changes.
+No measurable amount. Tooltips are cached per item; a cached tooltip costs less than the same tooltip without Statscope, and a rebuild (about one millisecond) only happens when something changes. A cached tooltip is only reused while the item and the lines other mods write into it are still the same, so charges, timers and numbers that depend on your stats stay current. A mod that changes one of its lines on every frame (a running countdown) makes Statscope rebuild that tooltip on every frame while you hover it, which costs about half a millisecond per frame.
 
 **Can I turn it off for a moment?**
 Set `enabled = false` in the config screen; every tooltip is then exactly as without Statscope.
